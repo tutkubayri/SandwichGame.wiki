@@ -1,5 +1,5 @@
-<h1 align="center">DJANGO – PYTHON</h1>
-<h2 align="center">Basics and Setup Environment</h2>
+<h2 align="center">DJANGO – PYTHON</h2>
+<h3 align="center">Basics and Setup Environment</h3>
 
 URL Mappers redirect HTTP requests to appropriate views. The URL mapper can also match particular patterns of strings or digits that appear in a URL and pass these to a view function as data. 
 Templates are responsible for formatting the response.
@@ -72,7 +72,9 @@ If you install Django into the default/global environment then you will only be 
 
 Virtual Environment Setup: ```pip3 install virtualenvwrapper-win```
 
-### _**Creating Virtual Environment**_
+***
+
+_**Creating Virtual Environment**_
 
 ```
 mkvirtualenv my_django_environment
@@ -88,7 +90,9 @@ virtualenvwrapper.user_scripts creating /home/ubuntu/.virtualenvs/t_env7/bin/get
 * workon name_of_environment — Activate the specified Python virtual environment
 * rmvirtualenv name_of_environment — Remove the specified environment.
 
-### _**Create New Project**_
+***
+
+_**Create New Project**_
 
 ```
 django-admin startproject locallibrary
@@ -97,7 +101,9 @@ cd locallibrary
 
 wsgi.py is used to help your Django application communicate with the web server. You can treat this as boilerplate.
 
-### _**Create Catalog Application**_
+***
+
+_**Create Catalog Application**_
 
 ```python3 manage.py startapp catalog```
 
@@ -117,6 +123,8 @@ As we change our model definitions, Django tracks the changes and can create dat
 python3 manage.py makemigrations
 python3 manage.py migrate
 ```
+
+***
 
 **Resources**
 * https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django
