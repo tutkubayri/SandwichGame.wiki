@@ -119,4 +119,4 @@ python3 manage.py migrate
 ```
 
 **Resources**
-* https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/development_environment
+* https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django
