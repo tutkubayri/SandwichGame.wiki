@@ -79,6 +79,22 @@ all_books = Book.objects.all()
 wild_books = Book.objects.filter(title__contains='wild')
 ``` 
 
+[Click for a helpful link about filters !](https://docs.djangoproject.com/en/2.1/ref/models/querysets/#field-lookups)
+
+To filter on a field that defines a one-to-many relationship to another model, you can "index" to fields within the related model with additional double underscores. So for example to filter for books with a specific genre pattern:
+
+```
+# Will match on: Fiction, Science fiction, non-fiction etc.
+books_containing_genre = Book.objects.filter(genre__name__icontains='fiction')
+``` 
+
+The code below allows to set the author to 'Null' if the associated author record is deleted.
+
+``` 
+author = models.ForeignKey('Author', on_delete=models.SET_NULL, null=True)
+``` 
+
+***
 
 **Resources**
 * https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django
